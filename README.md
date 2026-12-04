@@ -238,9 +238,9 @@ const me = {
 
 <div align="center">
 
-<img height="185" src="https://github-readme-stats.vercel.app/api?username=Kedarcl00&show_icons=true&theme=radical&hide_border=false&border_color=FF006E&bg_color=0D0221&title_color=FF006E&icon_color=00FF88&text_color=ffffff&ring_color=8B00FF&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="185" src="https://github-stats-extended.vercel.app/api?username=Kedarcl00&show_icons=true&theme=radical&hide_border=false&border_color=FF006E&bg_color=0D0221&title_color=FF006E&icon_color=00FF88&text_color=ffffff&ring_color=8B00FF&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 &nbsp;
-<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kedarcl00&layout=compact&theme=radical&hide_border=false&border_color=8B00FF&bg_color=0D0221&title_color=8B00FF&text_color=ffffff&langs_count=8" alt="Top Languages" />
+<img height="185" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kedarcl00&layout=compact&theme=radical&hide_border=false&border_color=8B00FF&bg_color=0D0221&title_color=8B00FF&text_color=ffffff&langs_count=8" alt="Top Languages" />
 
 </div>
 

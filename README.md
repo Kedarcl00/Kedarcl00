@@ -16,15 +16,15 @@
 <br/><br/>
 
 <!-- Neon Status Badges -->
-<img src="https://komarev.com/ghpvc/?username=Kedarcl00&label=👁️ Profile+Views&color=FF006E&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Kedarcl00&label=Profile+Views&color=FF006E&style=for-the-badge" alt="Profile Views" />
 &nbsp;
 <a href="https://github.com/Kedarcl00?tab=followers">
-  <img src="https://img.shields.io/github/followers/Kedarcl00?label=🤝 Followers&style=for-the-badge&color=8B00FF&labelColor=0D0221" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/Kedarcl00?label=Followers&style=for-the-badge&color=8B00FF&labelColor=0D0221" alt="Followers" />
 </a>
 &nbsp;
-<img src="https://img.shields.io/badge/⚡ Status-Actively%20Coding-00FF88?style=for-the-badge&labelColor=0D0221" alt="Status" />
+<img src="https://img.shields.io/badge/Status-Actively%20Coding-00FF88?style=for-the-badge&labelColor=0D0221" alt="Status" />
 &nbsp;
-<img src="https://img.shields.io/badge/🎯 Goal-Full--Stack Dev-00D4FF?style=for-the-badge&labelColor=0D0221" alt="Goal" />
+<img src="https://img.shields.io/badge/Goal-Full--Stack%20Dev-00D4FF?style=for-the-badge&labelColor=0D0221" alt="Goal" />
 
 </div>
 

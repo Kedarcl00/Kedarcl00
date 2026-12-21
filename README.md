@@ -36,10 +36,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF006E,50:8B00FF,100:00D4FF&height=3&section=header" width="100%" />
 
-<h2>
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" />
-  &nbsp;About Me
-</h2>
+<details open>
+<summary><h2><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" />&nbsp;About Me</h2></summary>
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding GIF" />
 
@@ -71,6 +69,8 @@ const me = {
 
 <br clear="right"/>
 
+</details>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF88,50:00D4FF,100:8B00FF&height=3&section=header" width="100%" />
 
 <br/>
@@ -79,10 +79,8 @@ const me = {
 <!--                   TECH STACK                              -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<h2>
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30" />
-  &nbsp;Tech Stack & Skills
-</h2>
+<details open>
+<summary><h2><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30" />&nbsp;Tech Stack & Skills</h2></summary>
 
 <div align="center">
 
@@ -109,6 +107,8 @@ const me = {
 
 </div>
 
+</details>
+
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B00FF,50:FF006E,100:FF8C00&height=3&section=header" width="100%" />
@@ -119,10 +119,8 @@ const me = {
 <!--                 FEATURED PROJECTS                         -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<h2>
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30" />
-  &nbsp;Featured Projects
-</h2>
+<details open>
+<summary><h2><img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30" />&nbsp;Featured Projects</h2></summary>
 
 <div align="center">
 
@@ -221,6 +219,8 @@ const me = {
 
 </div>
 
+</details>
+
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D4FF,50:00FF88,100:FFD700&height=3&section=header" width="100%" />
@@ -231,10 +231,8 @@ const me = {
 <!--                 GITHUB STATISTICS                         -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<h2>
-  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30" />
-  &nbsp;GitHub Statistics
-</h2>
+<details open>
+<summary><h2><img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30" />&nbsp;GitHub Statistics</h2></summary>
 
 <div align="center">
 
@@ -260,6 +258,8 @@ const me = {
 
 </div>
 
+</details>
+
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF006E,33:FFD700,66:00FF88,100:00D4FF&height=3&section=header" width="100%" />
@@ -270,10 +270,8 @@ const me = {
 <!--               CONTRIBUTION SNAKE 🐍                       -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<h2>
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30" />
-  &nbsp;Contribution Snake
-</h2>
+<details>
+<summary><h2><img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30" />&nbsp;Contribution Snake</h2></summary>
 
 <div align="center">
 
@@ -285,6 +283,8 @@ const me = {
 
 </div>
 
+</details>
+
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B00FF,50:FF006E,100:FF8C00&height=3&section=header" width="100%" />
@@ -295,10 +295,8 @@ const me = {
 <!--                 CURRENTLY LEARNING                        -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<h2>
-  <img src="https://media.giphy.com/media/eNAsjO55tPbgaor7ma/giphy.gif" width="30" />
-  &nbsp;Currently Learning
-</h2>
+<details>
+<summary><h2><img src="https://media.giphy.com/media/eNAsjO55tPbgaor7ma/giphy.gif" width="30" />&nbsp;Currently Learning</h2></summary>
 
 <div align="center">
 
@@ -316,6 +314,8 @@ const me = {
 
 > 🎯 **Next up:** REST API patterns · JWT Authentication · Full-stack deployment · React.js
 
+</details>
+
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF88,50:00D4FF,100:8B00FF&height=3&section=header" width="100%" />
@@ -326,10 +326,8 @@ const me = {
 <!--                   CONNECT WITH ME                         -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<h2>
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30" />
-  &nbsp;Connect With Me
-</h2>
+<details>
+<summary><h2><img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30" />&nbsp;Connect With Me</h2></summary>
 
 <div align="center">
 
@@ -348,6 +346,8 @@ const me = {
 <img src="https://img.shields.io/badge/💼 Available%20for-Opportunities-00FF88?style=for-the-badge&labelColor=0D0221" />
 
 </div>
+
+</details>
 
 <br/>
 
